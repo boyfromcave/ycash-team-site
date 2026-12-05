@@ -7,7 +7,7 @@ no control (a visitor who has asked their system for reduced motion gets a plain
 still logo). "Ycash = Your" never moves: the slot after it always reserves the longest
 phrase. The line scrolls away with the page and fits on one line down to a 320-pixel phone. Then
 the Ycash logo, centred, beating like a heart, and nine product tiles in two centred rows ("Use Ycash", "Run and
-build"); each tile leads to a one-screen page on the site: what the product is, how to get it, one
+build"), then a third row, "Upgrades", with the Yugen tile; each tile leads to a one-screen page on the site: what the product is, how to get it, one
 button. No other text, no footer links. Plain static files, no build step, no dependencies.
 
 ```bash
@@ -19,7 +19,7 @@ make links   # the same, plus every external link must answer
 | Path | What |
 |---|---|
 | `index.html` | the start page |
-| `yew/`, `yew-web/`, `yecwallet/`, `explorer/`, `faucet/`, `ycashd/`, `kogany/`, `yolo/`, `x402/`, `lightwalletd/` | one page per product (`index.html` each), served at `/<name>/` |
+| `yew/`, `yew-web/`, `yecwallet/`, `explorer/`, `faucet/`, `ycashd/`, `kogany/`, `yolo/`, `x402/`, `lightwalletd/`, `yugen/` | one page per product (`index.html` each), served at `/<name>/`; `yugen/` is the network upgrade, explained in full at kogany.ycash.team/yugen/ |
 | `404.html` | the page CloudFront shows for a missing address |
 | `assets/site.css` | look, layout and motion; colours are the variables at the top |
 | `assets/site.js` | the rotating word, the tile glow, the rise-in |
